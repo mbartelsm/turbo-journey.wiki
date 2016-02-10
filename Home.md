@@ -1,0 +1,1 @@
+Repository for worldbuilding related things, from conlanging to map-making.
